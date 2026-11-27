@@ -1,0 +1,30 @@
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+WARNING: The NVIDIA Driver was not detected.  GPU functionality will not be available.
+   Use the NVIDIA Container Toolkit to start this container with GPU support; see
+   https://docs.nvidia.com/datacenter/cloud-native/ .
+
+{
+ "rows": 709,
+ "marker_mismatch": [],
+ "total_tokens": 848142,
+ "max": 1565,
+ "p50": 1188,
+ "over_4096": 0,
+ "sample_render_head": "on't know the right words. ¿Cómo se dice eso de forma 
+natural?<turn|>\n<|turn>model\nHi Óscar! It's great that you're preparing for 
+that. Agronomy is a fascinating field. Since you are at a B1 level, let's use 
+professional terms that sound natural in a research context.\n\nFor *servicio 
+social*, we usually say **social service**. For *prácticas profesionales*, the 
+most common term is **internship**.\n\nSo, you could say: **I completed my 
+social service and now I am doing an internship on a local farm.**\n\nHow does 
+that sound to you? Can you try to combine that with your major in one 
+sentence?<turn|>\n"
+}
+Stopping app - local entrypoint completed.
+Runner terminated.
+✓ App completed. View run at 
+https://modal.com/apps/exbtpy/main/ap-S4BNIzibaxKxJNzka50Ub0

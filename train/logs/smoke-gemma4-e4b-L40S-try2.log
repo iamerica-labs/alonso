@@ -1,0 +1,75 @@
+✓ Initialized. View run at 
+https://modal.com/apps/exbtpy/main/ap-Z1O36uo5Qf3EmAFfO9gpDr
+✓ Created objects.
+├── ✓ Uploaded /workspace/alonso/train/halo_modal.py
+└── ✓ Created Function train.
+
+=============
+== PyTorch ==
+=============
+
+NVIDIA Release 26.03 (build 286725635)
+PyTorch Version 2.11.0a0+a6c236b
+Container image Copyright (c) 2025, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+Copyright (c) 2014-2024 Facebook Inc.
+Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)
+Copyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)
+Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)
+Copyright (c) 2011-2013 NYU                      (Clement Farabet)
+Copyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)
+Copyright (c) 2006      Idiap Research Institute (Samy Bengio)
+Copyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)
+Copyright (c) 2015      Google Inc.
+Copyright (c) 2015      Yangqing Jia
+Copyright (c) 2013-2016 The Caffe contributors
+All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+name, memory.total [MiB], driver_version
+NVIDIA L40S, 46068 MiB, 620.70.06
+2.11.0+cu130 5.23.0
+version = "1.3.0rc2"
+RUN: halo launch sft /alonso/gemma4-e4b-alonso-lora-smoke.yaml 
+/usr/local/lib/python3.12/dist-packages/transformers/training_args.py:1541: FutureWarning: `gradient_checkpointing` is deprecated and will be removed in v6. Use `activation_checkpointing` instead.
+  warnings.warn(f"`{old}` is deprecated and will be removed in v6. Use `{new}` instead.", FutureWarning)
+/usr/local/lib/python3.12/dist-packages/transformers/training_args.py:1541: FutureWarning: `gradient_checkpointing_kwargs` is deprecated and will be removed in v6. Use `activation_checkpointing_kwargs` instead.
+  warnings.warn(f"`{old}` is deprecated and will be removed in v6. Use `{new}` instead.", FutureWarning)
+[INFO|training_args.py:1845] 2026-11-26 20:19:44,626 >> PyTorch: setting up devices
+/usr/local/lib/python3.12/dist-packages/transformers/hf_argparser.py:380: FutureWarning: `pad_token` is deprecated and will be removed in v2.0.0. Set `tokenizer.pad_token` directly and pass it as `processing_class` to the trainer instead.
+  obj = dtype(**inputs)
+Traceback (most recent call last):
+  File "/workspace/scripts/training/sft.py", line 537, in <module>
+    with_distributed_teardown(main)()
+  File "/workspace/halo/entrypoints/script.py", line 331, in wrapper
+    result = main_fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scripts/training/sft.py", line 295, in main
+    args, sft_config, model_config, dist_args = parse_script_args(
+                                                ^^^^^^^^^^^^^^^^^^
+  File "/workspace/halo/entrypoints/script.py", line 104, in parse_script_args
+    output = parser.parse_dict(values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/halo/configs/parser.py", line 228, in parse_dict
+    return super().parse_dict(values, allow_extra_keys=allow_extra_keys)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/hf_argparser.py", line 383, in parse_dict
+    raise ValueError(f"Some keys are not used by the HfArgumentParser: {sorted(unused_keys)}")
+ValueError: Some keys are not used by the HfArgumentParser: ['model_config_overrides']
+WALL_SECONDS=42.3 EXIT=1
+memory.used [MiB]
+exit=1 wall=42.4s
+5 MiB
+total 2
+drwxr-xr-x 1 root root  3 Nov 26 20:15 .
+drwxr-xr-x 1 root root 16 Nov 26 20:15 ..
+drwxr-xr-x 1 root root  7 Nov 26 20:15 log
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/exbtpy/main/ap-Z1O36uo5Qf3EmAFfO9gpDr
+exit 0

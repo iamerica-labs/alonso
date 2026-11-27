@@ -1,0 +1,1724 @@
+✓ Initialized. View run at 
+https://modal.com/apps/exbtpy/main/ap-1qPXBstkJ7OMsXr1kmNbpk
+Building image im-kslFtS4dJcePEJffJ4yVlD
+
+=> Step 0: FROM public.ecr.aws/whitecircle/halo:blackwell
+Getting image source signatures
+Copying blob sha256:9c5b768a87a88f8781579d28a17aba9266fe0bf6edca1cfb2da94b834520e440
+Copying blob sha256:8bb7ec958af196ecfb36b5faba5cbc75c84dbf1ee7a4aa2295f1200c031ff85b
+Copying blob sha256:bf7ca59c8ae80107c9a05f8a2a7897a926283a1a0518b63eae10eb96501aae1a
+Copying blob sha256:bd7b8ba21fda66a2d28aaf0ee3551173493008ef971f7b210f8fa97217bb5ac9
+Copying blob sha256:76ad6bb7894ff2002c67442ad6f15eb83c2eaa587c63d428e40a46f7db6d1e42
+Copying blob sha256:260dfa2eefccbdb5ee4b64b3eb1bfb2df4f32d65bf6f37179746b6d502231feb
+Copying blob sha256:659b82c03647af401e46282852bd308fc5f9773d7bb8a97a1d2f72a7bee5d11f
+Copying blob sha256:d4f86a1b7b4825d47fae413b5d7454195b16bf7bf43bc50adbcea57a9ee0ff7f
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:351600bfb3e586b0d370ebea1838a5f01e488cfd701bd60e821eaf580c6ee30c
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:c52dfb296460a46e167243eff7130361f39a06b61dbb4515f0825bb9c1dd500f
+Copying blob sha256:505b3596871dc848819564871685b867b9172d390f4cf2bb20cd66287220ff0c
+Copying blob sha256:633c2bbdc5a381fe0fc52c3fa9a47fe59748e3e8b875c43dc9759c026af5790d
+Copying blob sha256:dc362704f4f5296dceb006cef99c9f5e072bb73d8f2a76e56c698d01f61b415c
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:424c83b320cadc484f14b0dd6fc26d1592b2b41e89cdd1a01291d727b17a9b9f
+Copying blob sha256:01356f1b0935b8b2d3cfc273ee55bb7881c425d3baabd26cb8e956f518d82f83
+Copying blob sha256:1ae6d982214873b3a74aee269f113ae7c06f931b1264427a3a2dcd3a205da0ae
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:9481e6e9388577012ea6bab8e387ef3df276a4098bbf3c5a8b099d2afbdbca3d
+Copying blob sha256:1caf6fefe197d6830e8f6163660cbcc3b10e6d192fc95dbe6b211bd0190a1904
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:78240c5b93e4d06370202bd00ba6196af66e171601e7e1ae7766df8b373d93d0
+Copying blob sha256:e695841f5d56504a5a94a6342b88e7827c0b812e91049874da5a80b4589af0d2
+Copying blob sha256:564f64065b22c22c83bb409e77ec9edc08c68db43ba4ff2a8002c6ec3cdcc5e4
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:4a1cb1e455433e76a0cdbac6c8a7e5e941f897158f110c2891dce8f2420bbf87
+Copying blob sha256:74d5005419f82d220a8ee4651aa8fe9aa560f83b6bcd820c8d612f0f69ee4748
+Copying blob sha256:e23501635768c3e88374ea6eb1a7b1b37941e02e1fcb74767a2b743a58ee1c9a
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:f81b0d4b67a16705370f0ac62def6b6e656ac7cd507a0bd174a4ca3877395ba1
+Copying blob sha256:61e88f9ef15a7970980bf2f864581f4566adb9f8802d3c50e1b4100b16ae849e
+Copying blob sha256:70409d912dcd9983374d6d3da9af7b7d12ba9cea849c3e5d39abb643b5ccee6e
+Copying blob sha256:79d1a5a8241aaf3d2977653e9ea1683c30f0ad6490b3fe766403c502de7ab38b
+Copying blob sha256:347e90e17b394358ce04bfef0c7e60b24089f02b82d2f46626d86da081208672
+Copying blob sha256:cf0172e9269912bb18676133fbadb225451ef352a302600034b9355da7f72e82
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:7cd76bcd8c2739208bf464c67f8cca28f8d468850b04008e4f700d101ebd29bf
+Copying blob sha256:1bdbe47140ae6d688db77f699770a7968e276edc59a92b0a509906de798e2a2b
+Copying blob sha256:f9d0218d63363b45bba9d562ddb3631c169401a1fa5888887d5d08c2e4256e7c
+Copying blob sha256:49b4351229816ce28587afaa7196ae1431b129bd2280991d537ce4664cf32ad1
+Copying blob sha256:9c093aa5e864a8fda5f731c8d32fcf2245d97c4bceeb35d3cf5d1894bce04899
+Copying blob sha256:2191a49150e5215d56b274a49d7ec68ed705611175872e3ef5dc0809dc768a14
+Copying blob sha256:2519ab266c9b2db49819c04207014e2da292aca5a2ea805b6e7c63336894b204
+Copying blob sha256:c4a0a6f8cebccc105e7e0fe7de5559221f16b944af6b732360d7bac150807bad
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:432ee0c32f17d559a98f650c556b54817b49812b6bd1e0c40e95720839dc0442
+Copying blob sha256:cd991fd11fbaee29f3ecffd6f64e70b88998da5352d71c20dc5536ad1cf2f8ab
+Copying blob sha256:0481c19dd14962ce7255735ff603ccfb6a649c05a97ca9ee0c93dba2e9d7e0e1
+Copying blob sha256:9c25e60458bad81a0fd8de34c8c4a6a6e80ae2e65fa472ecf0b91963f45195b0
+Copying blob sha256:a5a86b66e2086a7d99db0ddf6159edfc1d7022dfa2f39793d5263e44bca2ac64
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:383c9bfc58c8770881ec9023be766e17234ea3f0db50cbf570d9090110e55787
+Copying blob sha256:f6c963f8d9d48a22e2b56c348665d576d715eccbf1e9632fc2755fbb31a5005f
+Copying blob sha256:9da50f8569771ca0e3747ce912464ae4b479a228472a0608287ae7798d230ccd
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:eff7b715d8d318d1a992a4d14a39d694c159bbfbb64627327a039a590c0be2a6
+Copying blob sha256:59dc57f32cd59ea46d2951251c20ae689574750cf512a3dcde50d08af686bb84
+Copying blob sha256:3001b3af1eedcebfd4c682f02053b74cf376cc3da90eef3ae7548535447241b7
+Copying blob sha256:41c4470107d9483da09f4f44fee1984203e6a33c737f021ab82ad0ffe733d7fe
+Copying blob sha256:c4a5921f097bb9ea99c3f6fe0a9325ecd29787402b41beec99ee630807a013e3
+Copying blob sha256:d8c6dfc240106dd52898da1a5c54144951a1f29a527665d00e1f7308373aa0f5
+Copying blob sha256:25eaa993479feb1480313cf55ea94e79f15f11cbfb180cca260164eaf06da257
+Copying blob sha256:6e4008e7f5920525116af1746f1f7a6765ff5e00b776989eb25744282034867d
+Copying blob sha256:9796c3af50b3de4a6bd7a641713fceffde07944afa32936cff4dc5e5bc160361
+Copying blob sha256:bfa22fe3626c6b5a211be6fbee4546a21a1af862e28f7775bb71215be07ee8d6
+Copying blob sha256:678cddd904db2e0145638e36e4068e1f8d782ae868138093f8af1481ee60a1c4
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:629b83a8833295261e203923f615acd223dcf697959f577a88ecbe0ba02d1e37
+Copying blob sha256:8004412a9a1a59adb60dc4c3a617011b07b65a7ab76dbbdab371f96ce19c0e0b
+Copying blob sha256:7872d400d4da0fbe9343cf13a4980ba211bf0babe1cbf5b06afc437ee61f4e8b
+Copying blob sha256:03885eae9d285561a308ac98e162968ac14439bb0abe0893df2fdcdce803d297
+Copying blob sha256:83e7b9901a84bb741db54391087aae50e9d10722987692ae29f3cd55edf0cc29
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:9cbbb3b019ba902ddc619815020522e74e3330be7d64cfb7854acda1fcb00852
+Copying blob sha256:b2c8cc222c0f99e798d5e461098ce3d0d2a7886c2de4d27b97ede473dcf9c5cc
+Copying blob sha256:7597ffbe4ece48e42bfd9bb3cc18768d8efb273412b29f74dc4c058ee0f548ef
+Copying blob sha256:74860c46cc5126ba721a903faf2206010f99ac3db3788218062aef5e72a6713c
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:edd6d7305460136385829a6b70cc01a56299df86683c249efa3423709e240f8d
+Copying blob sha256:838265eb5556fd7d1cc5d0b0b13723ebc15a8e9d0764ab4d2636f096e49807d5
+Copying blob sha256:9a52089615eae8d272ba81403f607979ac2eda194b11dcb62d56f091d660a3e4
+Copying blob sha256:07559f04881ccda397978fc7a126a9d16c6bd66d6ab50881496e8b360a946982
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:4da392c83b7b9dcec26ab8bf1858e603f7ab9b7151ab76f6c6a819890d9c33ce
+Copying blob sha256:a085efb0726e3a7694d939901beb7c759ac348095196a31fcf6c94275ca4e0d1
+Copying blob sha256:bd7f9db7fbacddac9bff7be2ad6c9664d82ad002ecd51416232ff820471c3f34
+Copying blob sha256:3b410aa52553a2f3fb83e05c0cc4bd944d1669afac5eb08eedd9626ccf76eb5c
+Copying blob sha256:de0656eac92ffee186e95fa28f17eceee30a40e4c089e1a29f8705cedcf71060
+Copying blob sha256:010dad815d8389e839a69df100cfb014a0e9373108a797888279e2b1c6b7b2a3
+Copying blob sha256:aa022fc7e7c6adb77e87a9a4a8607e3b51abcc9119934466e2bc3a199e12212a
+Copying blob sha256:1c373c841d3247fc8ed21e9e7168a51469c5dfbd1ea30c68b53a2c4dc96d691a
+Copying blob sha256:4e3b3d9999a85f2ac30194993c65327239ad1738e53ceb8a6f785bb711cef17b
+Copying blob sha256:ecd5a6682ce414fb72643be9916632d3d92b40e1ac2701f7e0e3f68f445d5f40
+Copying blob sha256:0d0d07c1a93fab69a2506b634845da0dd94f452eec78735283c8be9d84773de1
+Copying blob sha256:2b36d578f712d0c2cfb2cea982b2288ed3545338b14a72f735568298d6a5fe51
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:6e269762664933bdbce766ee66ab7d64a44439569646b8a511c1a6a47e617a74
+Copying blob sha256:d4b5f9a201ba276593c207ab46c056a9d6656b481dcd74c0a8793f48169f7a85
+Copying blob sha256:c841784045203f53e63662899eca881b74fa5f99c782f6662d4ef7484e002804
+Copying blob sha256:d2399c8f7412a3f185b47bbb92f052dd225a8254ecc38bbb32cc0af07a80e47e
+Copying blob sha256:61cfa9ca1d17d395188bdd0f467ff80bc5db40c527c51c624908eb2c95563b77
+Copying blob sha256:87b3f42d2956c7d7d77d4ec88a2f86b42639ae455b68b5828dca66312d98b27a
+Copying blob sha256:998e2007f7444923c13d489f415846a913ce3eaefb9523fd909fc05db1c2aa66
+Copying blob sha256:8876f5f4ae58bcf4741fef5abaa8a45561b7e8db754f32225c7b0570bfb95894
+Copying blob sha256:49044afdb5eb1e3338b40e442ca1f48866ce561415e691396fefd78e5c7130c7
+Copying blob sha256:fa9d16901fc4c4b251deb22f1e6a3aab0bdf0f8b9b2a368854b1162b63d0d977
+Copying blob sha256:d30f4235beb5e3b445bd4516a76878d7bf5b4d882210743407b009197db66507
+Copying blob sha256:b97168ba679031ae8f15282c9cd3d841da8c807c2fa6436879ef2d17d8b6dec7
+Copying blob sha256:84405715eb913c4249300be78f747d5cc12a7ea9989527f13238c73bc440e3ab
+Copying blob sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1
+Copying blob sha256:e947e8709deb5ce45d8bd5e1daf3f93e21a128ad2c0cc364b4e6554448ca887d
+Copying config sha256:e960e0d076428319d01918063c021a73c4230cdf44d184561582a270205b2621
+Writing manifest to image destination
+Unpacking OCI image
+   • unpacking rootfs ...     
+   • ... done                 
+   • unpacked image rootfs: /tmp/task-data/ta-01M8CQKVCX9RH34T6N5YWPD8SB/registry-unpackYbPrdX
+Copied image in 28.60s
+Saving image...
+Image saved, took 68.33s
+
+Built image im-kslFtS4dJcePEJffJ4yVlD in 302.00s
+
+
+Building image im-dxy67tZtVTX9vRkxuschoW
+
+=> Step 0: FROM base
+
+=> Step 1: ENV HF_HOME=/cache/hf
+
+=> Step 2: ENV PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+Saving image...
+Image saved, took 9.43s
+
+Built image im-dxy67tZtVTX9vRkxuschoW in 13.64s
+
+
+✓ Created objects.
+├── ✓ Uploaded /workspace/alonso/train/halo_modal.py
+└── ✓ Created Function train.
+
+=============
+== PyTorch ==
+=============
+
+NVIDIA Release 26.03 (build 286725635)
+PyTorch Version 2.11.0a0+a6c236b
+Container image Copyright (c) 2025, NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+Copyright (c) 2014-2024 Facebook Inc.
+Copyright (c) 2011-2014 Idiap Research Institute (Ronan Collobert)
+Copyright (c) 2012-2014 Deepmind Technologies    (Koray Kavukcuoglu)
+Copyright (c) 2011-2012 NEC Laboratories America (Koray Kavukcuoglu)
+Copyright (c) 2011-2013 NYU                      (Clement Farabet)
+Copyright (c) 2006-2010 NEC Laboratories America (Ronan Collobert, Leon Bottou, Iain Melvin, Jason Weston)
+Copyright (c) 2006      Idiap Research Institute (Samy Bengio)
+Copyright (c) 2001-2004 Idiap Research Institute (Ronan Collobert, Samy Bengio, Johnny Mariethoz)
+Copyright (c) 2015      Google Inc.
+Copyright (c) 2015      Yangqing Jia
+Copyright (c) 2013-2016 The Caffe contributors
+All rights reserved.
+
+Various files include modifications (c) NVIDIA CORPORATION & AFFILIATES.  All rights reserved.
+
+GOVERNING TERMS: The software and materials are governed by the NVIDIA Software License Agreement
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-software-license-agreement/)
+and the Product-Specific Terms for NVIDIA AI Products
+(found at https://www.nvidia.com/en-us/agreements/enterprise-software/product-specific-terms-for-ai-products/).
+
+name, memory.total [MiB], driver_version
+NVIDIA L40S, 46068 MiB, 620.70.06
+2.11.0+cu130 5.23.0
+version = "1.3.0rc2"
+RUN: halo launch sft /alonso/gemma4-e4b-alonso-lora-smoke.yaml 
+/usr/local/lib/python3.12/dist-packages/transformers/training_args.py:1541: FutureWarning: `gradient_checkpointing` is deprecated and will be removed in v6. Use `activation_checkpointing` instead.
+  warnings.warn(f"`{old}` is deprecated and will be removed in v6. Use `{new}` instead.", FutureWarning)
+/usr/local/lib/python3.12/dist-packages/transformers/training_args.py:1541: FutureWarning: `gradient_checkpointing_kwargs` is deprecated and will be removed in v6. Use `activation_checkpointing_kwargs` instead.
+  warnings.warn(f"`{old}` is deprecated and will be removed in v6. Use `{new}` instead.", FutureWarning)
+[INFO|training_args.py:1845] 2026-11-26 20:15:57,670 >> PyTorch: setting up devices
+/usr/local/lib/python3.12/dist-packages/transformers/hf_argparser.py:380: FutureWarning: `pad_token` is deprecated and will be removed in v2.0.0. Set `tokenizer.pad_token` directly and pass it as `processing_class` to the trainer instead.
+  obj = dtype(**inputs)
+11/26/2026 20:15:57 - INFO - halo.runtime.filesystem - Shared-filesystem scope: {'DIST_SHARED_FILESYSTEM': 'shared', 'DIST_INPUT_SHARED_FILESYSTEM': 'shared', 'DIST_OUTPUT_SHARED_FILESYSTEM': 'shared'} (set DIST_SHARED_FILESYSTEM=0 for per-node local storage).
+[INFO|configuration_utils.py:1037] 2026-11-26 20:15:57,909 >> loading configuration file config.json from cache at /cache/hf/hub/models--google--gemma-4-E4B-it/snapshots/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/config.json
+[INFO|configuration_utils.py:1109] 2026-11-26 20:15:57,917 >> Model config Gemma4Config {
+  "architectures": [
+    "Gemma4ForConditionalGeneration"
+  ],
+  "audio_config": {
+    "attention_chunk_size": 12,
+    "attention_context_left": 13,
+    "attention_context_right": 0,
+    "attention_invalid_logits_value": -1000000000.0,
+    "attention_logit_cap": 50.0,
+    "conv_kernel_size": 5,
+    "dtype": "bfloat16",
+    "gradient_clipping": 10000000000.0,
+    "hidden_act": "silu",
+    "hidden_size": 1024,
+    "initializer_range": 0.02,
+    "model_type": "gemma4_audio",
+    "num_attention_heads": 8,
+    "num_hidden_layers": 12,
+    "output_proj_dims": 1536,
+    "residual_weight": 0.5,
+    "rms_norm_eps": 1e-06,
+    "subsampling_conv_channels": [
+      128,
+      32
+    ],
+    "use_clipped_linears": true
+  },
+  "audio_token_id": 258881,
+  "boa_token_id": 256000,
+  "boi_token_id": 255999,
+  "dtype": "bfloat16",
+  "eoa_token_id": 258883,
+  "eoa_token_index": 258883,
+  "eoi_token_id": 258882,
+  "eos_token_id": [
+    1,
+    106
+  ],
+  "image_token_id": 258880,
+  "initializer_range": 0.02,
+  "model_type": "gemma4",
+  "text_config": {
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "attention_k_eq_v": false,
+    "bos_token_id": 2,
+    "dtype": "bfloat16",
+    "enable_moe_block": false,
+    "eos_token_id": 1,
+    "expert_intermediate_size": null,
+    "final_logit_softcapping": 30.0,
+    "head_dim": 256,
+    "hidden_activation": "gelu_pytorch_tanh",
+    "hidden_size": 2560,
+    "hidden_size_per_layer_input": 256,
+    "initializer_range": 0.02,
+    "intermediate_size": 10240,
+    "layer_types": [
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention"
+    ],
+    "max_position_embeddings": 131072,
+    "model_type": "gemma4_text",
+    "moe_intermediate_size": null,
+    "num_attention_heads": 8,
+    "num_experts": null,
+    "num_hidden_layers": 42,
+    "num_key_value_heads": 2,
+    "num_kv_shared_layers": 18,
+    "pad_token_id": 0,
+    "per_layer_config": {
+      "05": {
+        "head_dim": 512
+      },
+      "11": {
+        "head_dim": 512
+      },
+      "17": {
+        "head_dim": 512
+      },
+      "23": {
+        "head_dim": 512
+      },
+      "29": {
+        "head_dim": 512
+      },
+      "35": {
+        "head_dim": 512
+      },
+      "41": {
+        "head_dim": 512
+      }
+    },
+    "rms_norm_eps": 1e-06,
+    "rope_parameters": {
+      "full_attention": {
+        "partial_rotary_factor": 0.25,
+        "rope_theta": 1000000.0,
+        "rope_type": "proportional"
+      },
+      "sliding_attention": {
+        "rope_theta": 10000.0,
+        "rope_type": "default"
+      }
+    },
+    "sliding_window": 512,
+    "tie_word_embeddings": true,
+    "top_k_experts": null,
+    "use_bidirectional_attention": null,
+    "use_cache": true,
+    "use_double_wide_mlp": false,
+    "vocab_size": 262144,
+    "vocab_size_per_layer_input": 262144
+  },
+  "tie_word_embeddings": true,
+  "transformers_version": "5.23.0",
+  "video_token_id": 258884,
+  "vision_config": {
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "default_output_length": 280,
+    "dtype": "bfloat16",
+    "global_head_dim": 64,
+    "head_dim": 64,
+    "hidden_activation": "gelu_pytorch_tanh",
+    "hidden_size": 768,
+    "initializer_range": 0.02,
+    "intermediate_size": 3072,
+    "max_position_embeddings": 131072,
+    "model_type": "gemma4_vision",
+    "num_attention_heads": 12,
+    "num_hidden_layers": 16,
+    "num_key_value_heads": 12,
+    "patch_size": 16,
+    "pooling_kernel_size": 3,
+    "position_embedding_size": 10240,
+    "rms_norm_eps": 1e-06,
+    "rope_parameters": {
+      "rope_theta": 100.0,
+      "rope_type": "axial"
+    },
+    "standardize": false,
+    "use_clipped_linears": true
+  },
+  "vision_soft_tokens_per_image": 280
+}
+
+[INFO|configuration_utils.py:1037] 2026-11-26 20:15:57,942 >> loading configuration file config.json from cache at /cache/hf/hub/models--google--gemma-4-E4B-it/snapshots/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/config.json
+[INFO|configuration_utils.py:1109] 2026-11-26 20:15:57,949 >> Model config Gemma4Config {
+  "architectures": [
+    "Gemma4ForConditionalGeneration"
+  ],
+  "audio_config": {
+    "attention_chunk_size": 12,
+    "attention_context_left": 13,
+    "attention_context_right": 0,
+    "attention_invalid_logits_value": -1000000000.0,
+    "attention_logit_cap": 50.0,
+    "conv_kernel_size": 5,
+    "dtype": "bfloat16",
+    "gradient_clipping": 10000000000.0,
+    "hidden_act": "silu",
+    "hidden_size": 1024,
+    "initializer_range": 0.02,
+    "model_type": "gemma4_audio",
+    "num_attention_heads": 8,
+    "num_hidden_layers": 12,
+    "output_proj_dims": 1536,
+    "residual_weight": 0.5,
+    "rms_norm_eps": 1e-06,
+    "subsampling_conv_channels": [
+      128,
+      32
+    ],
+    "use_clipped_linears": true
+  },
+  "audio_token_id": 258881,
+  "boa_token_id": 256000,
+  "boi_token_id": 255999,
+  "dtype": "bfloat16",
+  "eoa_token_id": 258883,
+  "eoa_token_index": 258883,
+  "eoi_token_id": 258882,
+  "eos_token_id": [
+    1,
+    106
+  ],
+  "image_token_id": 258880,
+  "initializer_range": 0.02,
+  "model_type": "gemma4",
+  "text_config": {
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "attention_k_eq_v": false,
+    "bos_token_id": 2,
+    "dtype": "bfloat16",
+    "enable_moe_block": false,
+    "eos_token_id": 1,
+    "expert_intermediate_size": null,
+    "final_logit_softcapping": 30.0,
+    "head_dim": 256,
+    "hidden_activation": "gelu_pytorch_tanh",
+    "hidden_size": 2560,
+    "hidden_size_per_layer_input": 256,
+    "initializer_range": 0.02,
+    "intermediate_size": 10240,
+    "layer_types": [
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention"
+    ],
+    "max_position_embeddings": 131072,
+    "model_type": "gemma4_text",
+    "moe_intermediate_size": null,
+    "num_attention_heads": 8,
+    "num_experts": null,
+    "num_hidden_layers": 42,
+    "num_key_value_heads": 2,
+    "num_kv_shared_layers": 18,
+    "pad_token_id": 0,
+    "per_layer_config": {
+      "05": {
+        "head_dim": 512
+      },
+      "11": {
+        "head_dim": 512
+      },
+      "17": {
+        "head_dim": 512
+      },
+      "23": {
+        "head_dim": 512
+      },
+      "29": {
+        "head_dim": 512
+      },
+      "35": {
+        "head_dim": 512
+      },
+      "41": {
+        "head_dim": 512
+      }
+    },
+    "rms_norm_eps": 1e-06,
+    "rope_parameters": {
+      "full_attention": {
+        "partial_rotary_factor": 0.25,
+        "rope_theta": 1000000.0,
+        "rope_type": "proportional"
+      },
+      "sliding_attention": {
+        "rope_theta": 10000.0,
+        "rope_type": "default"
+      }
+    },
+    "sliding_window": 512,
+    "tie_word_embeddings": true,
+    "top_k_experts": null,
+    "use_bidirectional_attention": null,
+    "use_cache": true,
+    "use_double_wide_mlp": false,
+    "vocab_size": 262144,
+    "vocab_size_per_layer_input": 262144
+  },
+  "tie_word_embeddings": true,
+  "transformers_version": "5.23.0",
+  "video_token_id": 258884,
+  "vision_config": {
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "default_output_length": 280,
+    "dtype": "bfloat16",
+    "global_head_dim": 64,
+    "head_dim": 64,
+    "hidden_activation": "gelu_pytorch_tanh",
+    "hidden_size": 768,
+    "initializer_range": 0.02,
+    "intermediate_size": 3072,
+    "max_position_embeddings": 131072,
+    "model_type": "gemma4_vision",
+    "num_attention_heads": 12,
+    "num_hidden_layers": 16,
+    "num_key_value_heads": 12,
+    "patch_size": 16,
+    "pooling_kernel_size": 3,
+    "position_embedding_size": 10240,
+    "rms_norm_eps": 1e-06,
+    "rope_parameters": {
+      "rope_theta": 100.0,
+      "rope_type": "axial"
+    },
+    "standardize": false,
+    "use_clipped_linears": true
+  },
+  "vision_soft_tokens_per_image": 280
+}
+
+11/26/2026 20:15:58 - INFO - halo.distributed.parallelism_config - ============================================================
+PARALLELISM: DATA PARALLEL
+  World: 1 (1 nodes × 1 GPUs)
+  Data parallel: 1 distinct batches
+  Gradient sync: 1 ranks
+============================================================
+11/26/2026 20:15:58 - INFO - halo.data.pipeline.coordinated_map - [loading dataset /alonso/data/smoke.jsonl] Main (rank 0)...
+11/26/2026 20:15:58 - INFO - halo.data.sources.loading - Loading dataset from local file: /alonso/data/smoke.jsonl
+
+[1AGenerating train split: 0 examples [00:00, ? examples/s]
+[1AGenerating train split: 14 examples [00:00, 2812.27 examples/s]
+11/26/2026 20:15:58 - INFO - halo.data.pipeline.coordinated_map - [loading dataset /alonso/data/smoke.jsonl] Main (rank 0) completed
+11/26/2026 20:15:58 - INFO - halo.data.pipeline.coordinated_map - [filter operation (filtering empty messages (train))] Main (rank 0)...
+
+[1Afiltering empty messages (train):   0%|          | 0/12 [00:00<?, ? examples/s]
+[1Afiltering empty messages (train): 100%|██████████| 12/12 [00:00<00:00, 2272.10 examples/s]
+11/26/2026 20:15:58 - INFO - halo.data.pipeline.coordinated_map - [filter operation (filtering empty messages (train))] Main (rank 0) completed
+11/26/2026 20:15:58 - INFO - halo.data.pipeline.coordinated_map - [filter operation (filtering empty messages (test))] Main (rank 0)...
+
+[1Afiltering empty messages (test):   0%|          | 0/2 [00:00<?, ? examples/s]
+[1Afiltering empty messages (test): 100%|██████████| 2/2 [00:00<00:00, 571.43 examples/s]
+11/26/2026 20:15:58 - INFO - halo.data.pipeline.coordinated_map - [filter operation (filtering empty messages (test))] Main (rank 0) completed
+11/26/2026 20:15:58 - INFO - halo.data.sources.corpus - Normalizing dataset schemas before concatenation...
+11/26/2026 20:15:58 - INFO - halo.data.sources.corpus - Concatenating 1 training datasets
+11/26/2026 20:15:58 - INFO - halo.data.sources.corpus - Concatenating 1 test datasets
+11/26/2026 20:15:58 - INFO - halo.data.sources.loading - Training data after schema normalization: 12
+11/26/2026 20:15:58 - INFO - halo.data.sources.loading - Columns in training dataset: ['messages']
+11/26/2026 20:15:58 - INFO - halo.data.sources.loading - Test data after schema normalization: 2
+11/26/2026 20:15:58 - INFO - halo.data.sources.loading - Columns in test dataset: ['messages']
+[INFO|configuration_utils.py:1037] 2026-11-26 20:15:58,230 >> loading configuration file config.json from cache at /cache/hf/hub/models--google--gemma-4-E4B-it/snapshots/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/config.json
+[INFO|configuration_utils.py:1109] 2026-11-26 20:15:58,238 >> Model config Gemma4Config {
+  "architectures": [
+    "Gemma4ForConditionalGeneration"
+  ],
+  "audio_config": {
+    "attention_chunk_size": 12,
+    "attention_context_left": 13,
+    "attention_context_right": 0,
+    "attention_invalid_logits_value": -1000000000.0,
+    "attention_logit_cap": 50.0,
+    "conv_kernel_size": 5,
+    "dtype": "bfloat16",
+    "gradient_clipping": 10000000000.0,
+    "hidden_act": "silu",
+    "hidden_size": 1024,
+    "initializer_range": 0.02,
+    "model_type": "gemma4_audio",
+    "num_attention_heads": 8,
+    "num_hidden_layers": 12,
+    "output_proj_dims": 1536,
+    "residual_weight": 0.5,
+    "rms_norm_eps": 1e-06,
+    "subsampling_conv_channels": [
+      128,
+      32
+    ],
+    "use_clipped_linears": true
+  },
+  "audio_token_id": 258881,
+  "boa_token_id": 256000,
+  "boi_token_id": 255999,
+  "dtype": "bfloat16",
+  "eoa_token_id": 258883,
+  "eoa_token_index": 258883,
+  "eoi_token_id": 258882,
+  "eos_token_id": [
+    1,
+    106
+  ],
+  "image_token_id": 258880,
+  "initializer_range": 0.02,
+  "model_type": "gemma4",
+  "text_config": {
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "attention_k_eq_v": false,
+    "bos_token_id": 2,
+    "dtype": "bfloat16",
+    "enable_moe_block": false,
+    "eos_token_id": 1,
+    "expert_intermediate_size": null,
+    "final_logit_softcapping": 30.0,
+    "head_dim": 256,
+    "hidden_activation": "gelu_pytorch_tanh",
+    "hidden_size": 2560,
+    "hidden_size_per_layer_input": 256,
+    "initializer_range": 0.02,
+    "intermediate_size": 10240,
+    "layer_types": [
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention"
+    ],
+    "max_position_embeddings": 131072,
+    "model_type": "gemma4_text",
+    "moe_intermediate_size": null,
+    "num_attention_heads": 8,
+    "num_experts": null,
+    "num_hidden_layers": 42,
+    "num_key_value_heads": 2,
+    "num_kv_shared_layers": 18,
+    "pad_token_id": 0,
+    "per_layer_config": {
+      "05": {
+        "head_dim": 512
+      },
+      "11": {
+        "head_dim": 512
+      },
+      "17": {
+        "head_dim": 512
+      },
+      "23": {
+        "head_dim": 512
+      },
+      "29": {
+        "head_dim": 512
+      },
+      "35": {
+        "head_dim": 512
+      },
+      "41": {
+        "head_dim": 512
+      }
+    },
+    "rms_norm_eps": 1e-06,
+    "rope_parameters": {
+      "full_attention": {
+        "partial_rotary_factor": 0.25,
+        "rope_theta": 1000000.0,
+        "rope_type": "proportional"
+      },
+      "sliding_attention": {
+        "rope_theta": 10000.0,
+        "rope_type": "default"
+      }
+    },
+    "sliding_window": 512,
+    "tie_word_embeddings": true,
+    "top_k_experts": null,
+    "use_bidirectional_attention": null,
+    "use_cache": true,
+    "use_double_wide_mlp": false,
+    "vocab_size": 262144,
+    "vocab_size_per_layer_input": 262144
+  },
+  "tie_word_embeddings": true,
+  "transformers_version": "5.23.0",
+  "video_token_id": 258884,
+  "vision_config": {
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "default_output_length": 280,
+    "dtype": "bfloat16",
+    "global_head_dim": 64,
+    "head_dim": 64,
+    "hidden_activation": "gelu_pytorch_tanh",
+    "hidden_size": 768,
+    "initializer_range": 0.02,
+    "intermediate_size": 3072,
+    "max_position_embeddings": 131072,
+    "model_type": "gemma4_vision",
+    "num_attention_heads": 12,
+    "num_hidden_layers": 16,
+    "num_key_value_heads": 12,
+    "patch_size": 16,
+    "pooling_kernel_size": 3,
+    "position_embedding_size": 10240,
+    "rms_norm_eps": 1e-06,
+    "rope_parameters": {
+      "rope_theta": 100.0,
+      "rope_type": "axial"
+    },
+    "standardize": false,
+    "use_clipped_linears": true
+  },
+  "vision_soft_tokens_per_image": 280
+}
+
+[INFO|processing_utils.py:1512] 2026-11-26 20:15:58,500 >> loading configuration file processor_config.json from cache at /cache/hf/hub/models--google--gemma-4-E4B-it/snapshots/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/processor_config.json
+[INFO|processing_utils.py:1512] 2026-11-26 20:15:58,531 >> loading configuration file processor_config.json from cache at /cache/hf/hub/models--google--gemma-4-E4B-it/snapshots/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/processor_config.json
+[INFO|feature_extraction_utils.py:555] 2026-11-26 20:15:58,554 >> loading configuration file preprocessor_config.json from cache at None
+[INFO|feature_extraction_utils.py:555] 2026-11-26 20:15:58,559 >> loading configuration file preprocessor_config.json from cache at None
+[INFO|feature_extraction_utils.py:594] 2026-11-26 20:15:58,561 >> Feature extractor Gemma4AudioFeatureExtractor {
+  "dither": 0.0,
+  "feature_extractor_type": "Gemma4AudioFeatureExtractor",
+  "feature_size": 128,
+  "fft_length": 512,
+  "fft_overdrive": false,
+  "frame_length": 320,
+  "hop_length": 160,
+  "input_scale_factor": 1.0,
+  "max_frequency": 8000.0,
+  "mel_floor": 0.001,
+  "min_frequency": 0.0,
+  "padding_side": "right",
+  "padding_value": 0.0,
+  "per_bin_mean": null,
+  "per_bin_stddev": null,
+  "preemphasis": 0.0,
+  "preemphasis_htk_flavor": true,
+  "return_attention_mask": true,
+  "sampling_rate": 16000
+}
+
+[INFO|image_processing_base.py:360] 2026-11-26 20:15:58,563 >> loading configuration file preprocessor_config.json from cache at None
+[INFO|image_processing_base.py:360] 2026-11-26 20:15:58,568 >> loading configuration file preprocessor_config.json from cache at None
+[INFO|image_processing_base.py:401] 2026-11-26 20:15:58,569 >> Image processor Gemma4ImageProcessor {
+  "do_convert_rgb": true,
+  "do_normalize": false,
+  "do_rescale": true,
+  "do_resize": true,
+  "image_mean": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "image_processor_type": "Gemma4ImageProcessor",
+  "image_seq_length": 280,
+  "image_std": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "max_soft_tokens": 280,
+  "patch_size": 16,
+  "pooling_kernel_size": 3,
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098
+}
+
+[INFO|configuration_utils.py:1037] 2026-11-26 20:15:58,570 >> loading configuration file config.json from cache at /cache/hf/hub/models--google--gemma-4-E4B-it/snapshots/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/config.json
+[INFO|configuration_utils.py:1109] 2026-11-26 20:15:58,578 >> Model config Gemma4Config {
+  "architectures": [
+    "Gemma4ForConditionalGeneration"
+  ],
+  "audio_config": {
+    "attention_chunk_size": 12,
+    "attention_context_left": 13,
+    "attention_context_right": 0,
+    "attention_invalid_logits_value": -1000000000.0,
+    "attention_logit_cap": 50.0,
+    "conv_kernel_size": 5,
+    "dtype": "bfloat16",
+    "gradient_clipping": 10000000000.0,
+    "hidden_act": "silu",
+    "hidden_size": 1024,
+    "initializer_range": 0.02,
+    "model_type": "gemma4_audio",
+    "num_attention_heads": 8,
+    "num_hidden_layers": 12,
+    "output_proj_dims": 1536,
+    "residual_weight": 0.5,
+    "rms_norm_eps": 1e-06,
+    "subsampling_conv_channels": [
+      128,
+      32
+    ],
+    "use_clipped_linears": true
+  },
+  "audio_token_id": 258881,
+  "boa_token_id": 256000,
+  "boi_token_id": 255999,
+  "dtype": "bfloat16",
+  "eoa_token_id": 258883,
+  "eoa_token_index": 258883,
+  "eoi_token_id": 258882,
+  "eos_token_id": [
+    1,
+    106
+  ],
+  "image_token_id": 258880,
+  "initializer_range": 0.02,
+  "model_type": "gemma4",
+  "text_config": {
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "attention_k_eq_v": false,
+    "bos_token_id": 2,
+    "dtype": "bfloat16",
+    "enable_moe_block": false,
+    "eos_token_id": 1,
+    "expert_intermediate_size": null,
+    "final_logit_softcapping": 30.0,
+    "head_dim": 256,
+    "hidden_activation": "gelu_pytorch_tanh",
+    "hidden_size": 2560,
+    "hidden_size_per_layer_input": 256,
+    "initializer_range": 0.02,
+    "intermediate_size": 10240,
+    "layer_types": [
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention"
+    ],
+    "max_position_embeddings": 131072,
+    "model_type": "gemma4_text",
+    "moe_intermediate_size": null,
+    "num_attention_heads": 8,
+    "num_experts": null,
+    "num_hidden_layers": 42,
+    "num_key_value_heads": 2,
+    "num_kv_shared_layers": 18,
+    "pad_token_id": 0,
+    "per_layer_config": {
+      "05": {
+        "head_dim": 512
+      },
+      "11": {
+        "head_dim": 512
+      },
+      "17": {
+        "head_dim": 512
+      },
+      "23": {
+        "head_dim": 512
+      },
+      "29": {
+        "head_dim": 512
+      },
+      "35": {
+        "head_dim": 512
+      },
+      "41": {
+        "head_dim": 512
+      }
+    },
+    "rms_norm_eps": 1e-06,
+    "rope_parameters": {
+      "full_attention": {
+        "partial_rotary_factor": 0.25,
+        "rope_theta": 1000000.0,
+        "rope_type": "proportional"
+      },
+      "sliding_attention": {
+        "rope_theta": 10000.0,
+        "rope_type": "default"
+      }
+    },
+    "sliding_window": 512,
+    "tie_word_embeddings": true,
+    "top_k_experts": null,
+    "use_bidirectional_attention": null,
+    "use_cache": true,
+    "use_double_wide_mlp": false,
+    "vocab_size": 262144,
+    "vocab_size_per_layer_input": 262144
+  },
+  "tie_word_embeddings": true,
+  "transformers_version": "5.23.0",
+  "video_token_id": 258884,
+  "vision_config": {
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "default_output_length": 280,
+    "dtype": "bfloat16",
+    "global_head_dim": 64,
+    "head_dim": 64,
+    "hidden_activation": "gelu_pytorch_tanh",
+    "hidden_size": 768,
+    "initializer_range": 0.02,
+    "intermediate_size": 3072,
+    "max_position_embeddings": 131072,
+    "model_type": "gemma4_vision",
+    "num_attention_heads": 12,
+    "num_hidden_layers": 16,
+    "num_key_value_heads": 12,
+    "patch_size": 16,
+    "pooling_kernel_size": 3,
+    "position_embedding_size": 10240,
+    "rms_norm_eps": 1e-06,
+    "rope_parameters": {
+      "rope_theta": 100.0,
+      "rope_type": "axial"
+    },
+    "standardize": false,
+    "use_clipped_linears": true
+  },
+  "vision_soft_tokens_per_image": 280
+}
+
+[INFO|video_processing_utils.py:425] 2026-11-26 20:16:01,241 >> loading configuration file video_preprocessor_config.json from cache at None
+[INFO|video_processing_utils.py:425] 2026-11-26 20:16:01,248 >> loading configuration file video_preprocessor_config.json from cache at None
+[INFO|video_processing_utils.py:466] 2026-11-26 20:16:01,248 >> Video processor Gemma4VideoProcessor {
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_rescale": true,
+  "do_resize": true,
+  "do_sample_frames": true,
+  "image_mean": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "image_std": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "max_soft_tokens": 70,
+  "num_frames": 32,
+  "patch_size": 16,
+  "pooling_kernel_size": 3,
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "return_metadata": false,
+  "video_processor_type": "Gemma4VideoProcessor"
+}
+
+[INFO|processing_utils.py:1587] 2026-11-26 20:16:01,250 >> Processor Gemma4Processor:
+- feature_extractor: Gemma4AudioFeatureExtractor {
+  "dither": 0.0,
+  "feature_extractor_type": "Gemma4AudioFeatureExtractor",
+  "feature_size": 128,
+  "fft_length": 512,
+  "fft_overdrive": false,
+  "frame_length": 320,
+  "hop_length": 160,
+  "input_scale_factor": 1.0,
+  "max_frequency": 8000.0,
+  "mel_floor": 0.001,
+  "min_frequency": 0.0,
+  "padding_side": "right",
+  "padding_value": 0.0,
+  "per_bin_mean": null,
+  "per_bin_stddev": null,
+  "preemphasis": 0.0,
+  "preemphasis_htk_flavor": true,
+  "return_attention_mask": true,
+  "sampling_rate": 16000
+}
+
+- image_processor: Gemma4ImageProcessor {
+  "do_convert_rgb": true,
+  "do_normalize": false,
+  "do_rescale": true,
+  "do_resize": true,
+  "image_mean": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "image_processor_type": "Gemma4ImageProcessor",
+  "image_seq_length": 280,
+  "image_std": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "max_soft_tokens": 280,
+  "patch_size": 16,
+  "pooling_kernel_size": 3,
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098
+}
+
+- tokenizer: GemmaTokenizer(name_or_path='google/gemma-4-E4B-it', vocab_size=262144, model_max_length=1000000000000000019884624838656, padding_side='left', truncation_side='right', special_tokens={'bos_token': '<bos>', 'eos_token': '<eos>', 'unk_token': '<unk>', 'pad_token': '<pad>', 'mask_token': '<mask>', 'audio_token': '<|audio|>', 'boa_token': '<|audio>', 'boi_token': '<|image>', 'eoa_token': '<audio|>', 'eoc_token': '<channel|>', 'eoi_token': '<image|>', 'eot_token': '<turn|>', 'escape_token': '<|"|>', 'etc_token': '<tool_call|>', 'etd_token': '<tool|>', 'etr_token': '<tool_response|>', 'image_token': '<|image|>', 'soc_token': '<|channel>', 'sot_token': '<|turn>', 'stc_token': '<|tool_call>', 'std_token': '<|tool>', 'str_token': '<|tool_response>', 'think_token': '<|think|>'}, added_tokens_decoder={
+        0: AddedToken("<pad>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        1: AddedToken("<eos>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        2: AddedToken("<bos>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        3: AddedToken("<unk>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        4: AddedToken("<mask>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        46: AddedToken("<|tool>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        47: AddedToken("<tool|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        48: AddedToken("<|tool_call>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        49: AddedToken("<tool_call|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        50: AddedToken("<|tool_response>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        51: AddedToken("<tool_response|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        52: AddedToken("<|"|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        98: AddedToken("<|think|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        100: AddedToken("<|channel>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        101: AddedToken("<channel|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        105: AddedToken("<|turn>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        106: AddedToken("<turn|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        255999: AddedToken("<|image>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        256000: AddedToken("<|audio>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        258880: AddedToken("<|image|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        258881: AddedToken("<|audio|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        258882: AddedToken("<image|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        258883: AddedToken("<audio|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+        258884: AddedToken("<|video|>", rstrip=False, lstrip=False, single_word=False, normalized=False, special=True),
+})
+- video_processor: Gemma4VideoProcessor {
+  "do_convert_rgb": true,
+  "do_normalize": true,
+  "do_rescale": true,
+  "do_resize": true,
+  "do_sample_frames": true,
+  "image_mean": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "image_std": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "max_soft_tokens": 70,
+  "num_frames": 32,
+  "patch_size": 16,
+  "pooling_kernel_size": 3,
+  "resample": 3,
+  "rescale_factor": 0.00392156862745098,
+  "return_metadata": false,
+  "video_processor_type": "Gemma4VideoProcessor"
+}
+
+
+{
+  "audio_ms_per_token": 40,
+  "audio_seq_length": 750,
+  "feature_extractor": {
+    "dither": 0.0,
+    "feature_extractor_type": "Gemma4AudioFeatureExtractor",
+    "feature_size": 128,
+    "fft_length": 512,
+    "fft_overdrive": false,
+    "frame_length": 320,
+    "hop_length": 160,
+    "input_scale_factor": 1.0,
+    "max_frequency": 8000.0,
+    "mel_floor": 0.001,
+    "min_frequency": 0.0,
+    "padding_side": "right",
+    "padding_value": 0.0,
+    "per_bin_mean": null,
+    "per_bin_stddev": null,
+    "preemphasis": 0.0,
+    "preemphasis_htk_flavor": true,
+    "return_attention_mask": true,
+    "sampling_rate": 16000
+  },
+  "image_processor": {
+    "do_convert_rgb": true,
+    "do_normalize": false,
+    "do_rescale": true,
+    "do_resize": true,
+    "image_mean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "image_processor_type": "Gemma4ImageProcessor",
+    "image_seq_length": 280,
+    "image_std": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "max_soft_tokens": 280,
+    "patch_size": 16,
+    "pooling_kernel_size": 3,
+    "resample": 3,
+    "rescale_factor": 0.00392156862745098
+  },
+  "image_seq_length": 280,
+  "processor_class": "Gemma4Processor",
+  "video_processor": {
+    "do_convert_rgb": true,
+    "do_normalize": true,
+    "do_rescale": true,
+    "do_resize": true,
+    "do_sample_frames": true,
+    "image_mean": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "image_std": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "max_soft_tokens": 70,
+    "num_frames": 32,
+    "patch_size": 16,
+    "pooling_kernel_size": 3,
+    "resample": 3,
+    "rescale_factor": 0.00392156862745098,
+    "return_metadata": false,
+    "video_processor_type": "Gemma4VideoProcessor"
+  }
+}
+
+
+[1AFetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]
+[1AFetching 9 files: 100%|██████████| 9/9 [01:04<00:00,  7.16s/it]
+[1AFetching 9 files: 100%|██████████| 9/9 [01:04<00:00,  7.16s/it]
+[INFO|configuration_utils.py:1037] 2026-11-26 20:17:05,747 >> loading configuration file config.json from cache at /cache/hf/hub/models--google--gemma-4-E4B-it/snapshots/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/config.json
+[INFO|configuration_utils.py:1109] 2026-11-26 20:17:05,755 >> Model config Gemma4Config {
+  "architectures": [
+    "Gemma4ForConditionalGeneration"
+  ],
+  "audio_config": {
+    "attention_chunk_size": 12,
+    "attention_context_left": 13,
+    "attention_context_right": 0,
+    "attention_invalid_logits_value": -1000000000.0,
+    "attention_logit_cap": 50.0,
+    "conv_kernel_size": 5,
+    "dtype": "bfloat16",
+    "gradient_clipping": 10000000000.0,
+    "hidden_act": "silu",
+    "hidden_size": 1024,
+    "initializer_range": 0.02,
+    "model_type": "gemma4_audio",
+    "num_attention_heads": 8,
+    "num_hidden_layers": 12,
+    "output_proj_dims": 1536,
+    "residual_weight": 0.5,
+    "rms_norm_eps": 1e-06,
+    "subsampling_conv_channels": [
+      128,
+      32
+    ],
+    "use_clipped_linears": true
+  },
+  "audio_token_id": 258881,
+  "boa_token_id": 256000,
+  "boi_token_id": 255999,
+  "dtype": "bfloat16",
+  "eoa_token_id": 258883,
+  "eoa_token_index": 258883,
+  "eoi_token_id": 258882,
+  "eos_token_id": [
+    1,
+    106
+  ],
+  "image_token_id": 258880,
+  "initializer_range": 0.02,
+  "model_type": "gemma4",
+  "text_config": {
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "attention_k_eq_v": false,
+    "bos_token_id": 2,
+    "dtype": "bfloat16",
+    "enable_moe_block": false,
+    "eos_token_id": 1,
+    "expert_intermediate_size": null,
+    "final_logit_softcapping": 30.0,
+    "head_dim": 256,
+    "hidden_activation": "gelu_pytorch_tanh",
+    "hidden_size": 2560,
+    "hidden_size_per_layer_input": 256,
+    "initializer_range": 0.02,
+    "intermediate_size": 10240,
+    "layer_types": [
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention"
+    ],
+    "max_position_embeddings": 131072,
+    "model_type": "gemma4_text",
+    "moe_intermediate_size": null,
+    "num_attention_heads": 8,
+    "num_experts": null,
+    "num_hidden_layers": 42,
+    "num_key_value_heads": 2,
+    "num_kv_shared_layers": 18,
+    "pad_token_id": 0,
+    "per_layer_config": {
+      "05": {
+        "head_dim": 512
+      },
+      "11": {
+        "head_dim": 512
+      },
+      "17": {
+        "head_dim": 512
+      },
+      "23": {
+        "head_dim": 512
+      },
+      "29": {
+        "head_dim": 512
+      },
+      "35": {
+        "head_dim": 512
+      },
+      "41": {
+        "head_dim": 512
+      }
+    },
+    "rms_norm_eps": 1e-06,
+    "rope_parameters": {
+      "full_attention": {
+        "partial_rotary_factor": 0.25,
+        "rope_theta": 1000000.0,
+        "rope_type": "proportional"
+      },
+      "sliding_attention": {
+        "rope_theta": 10000.0,
+        "rope_type": "default"
+      }
+    },
+    "sliding_window": 512,
+    "tie_word_embeddings": true,
+    "top_k_experts": null,
+    "use_bidirectional_attention": null,
+    "use_cache": true,
+    "use_double_wide_mlp": false,
+    "vocab_size": 262144,
+    "vocab_size_per_layer_input": 262144
+  },
+  "tie_word_embeddings": true,
+  "transformers_version": "5.23.0",
+  "video_token_id": 258884,
+  "vision_config": {
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "default_output_length": 280,
+    "dtype": "bfloat16",
+    "global_head_dim": 64,
+    "head_dim": 64,
+    "hidden_activation": "gelu_pytorch_tanh",
+    "hidden_size": 768,
+    "initializer_range": 0.02,
+    "intermediate_size": 3072,
+    "max_position_embeddings": 131072,
+    "model_type": "gemma4_vision",
+    "num_attention_heads": 12,
+    "num_hidden_layers": 16,
+    "num_key_value_heads": 12,
+    "patch_size": 16,
+    "pooling_kernel_size": 3,
+    "position_embedding_size": 10240,
+    "rms_norm_eps": 1e-06,
+    "rope_parameters": {
+      "rope_theta": 100.0,
+      "rope_type": "axial"
+    },
+    "standardize": false,
+    "use_clipped_linears": true
+  },
+  "vision_soft_tokens_per_image": 280
+}
+
+11/26/2026 20:17:05 - WARNING - halo.models.attention.backend_setup - Wide-head SDPA patch: forcing mem-efficient SDPA and use_gqa_in_sdpa=False PROCESS-GLOBALLY — every other sdpa model in this process (e.g. a frozen teacher beside a narrower-headed policy) takes the manual-KV-repeat path too (numerics identical; perf/memory only).
+11/26/2026 20:17:05 - INFO - halo.models.attention.backend_setup - Forced mem-efficient SDPA + manual KV repeat for heads wider than 256 (unlocks seq>20k by avoiding the math kernel's score matrix)
+11/26/2026 20:17:05 - INFO - halo.models.attention.sdpa_flex_sliding - Registered attention 'sdpa_flex_sliding': masked causal layers (sliding windows, packed documents) on compiled block-sparse FlexAttention, mem-efficient-only global layers on matmul attention or, on packed rows past its budget, per-document mem-efficient attention, the rest on SDPA.
+11/26/2026 20:17:05 - INFO - halo.model_loading.liger.dispatch - Liger Kernel not available for model_type=gemma4; falling back to text sub-config model_type=gemma4_text (toolkit applier)
+11/26/2026 20:17:05 - INFO - halo.model_loading.liger.dispatch - Applying Liger Kernel for gemma4_text: {'rope': False, 'cross_entropy': True, 'fused_linear_cross_entropy': False, 'rms_norm': True, 'geglu': True}
+11/26/2026 20:17:05 - INFO - halo.model_loading.liger.applier - Liger Kernel applied to gemma4_text: apply_liger_kernel_to_gemma4_text(), RMSNorm(Gemma4RMSNorm), GLU(Gemma4TextMLP), CrossEntropy
+11/26/2026 20:17:05 - INFO - halo.model_loading.liger.dispatch - ✓ Liger Kernel applied for gemma4_text
+[INFO|configuration_utils.py:1037] 2026-11-26 20:17:05,762 >> loading configuration file config.json from cache at /cache/hf/hub/models--google--gemma-4-E4B-it/snapshots/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/config.json
+[INFO|configuration_utils.py:1109] 2026-11-26 20:17:05,769 >> Model config Gemma4Config {
+  "architectures": [
+    "Gemma4ForConditionalGeneration"
+  ],
+  "audio_config": {
+    "attention_chunk_size": 12,
+    "attention_context_left": 13,
+    "attention_context_right": 0,
+    "attention_invalid_logits_value": -1000000000.0,
+    "attention_logit_cap": 50.0,
+    "conv_kernel_size": 5,
+    "dtype": "bfloat16",
+    "gradient_clipping": 10000000000.0,
+    "hidden_act": "silu",
+    "hidden_size": 1024,
+    "initializer_range": 0.02,
+    "model_type": "gemma4_audio",
+    "num_attention_heads": 8,
+    "num_hidden_layers": 12,
+    "output_proj_dims": 1536,
+    "residual_weight": 0.5,
+    "rms_norm_eps": 1e-06,
+    "subsampling_conv_channels": [
+      128,
+      32
+    ],
+    "use_clipped_linears": true
+  },
+  "audio_token_id": 258881,
+  "boa_token_id": 256000,
+  "boi_token_id": 255999,
+  "dtype": "bfloat16",
+  "eoa_token_id": 258883,
+  "eoa_token_index": 258883,
+  "eoi_token_id": 258882,
+  "eos_token_id": [
+    1,
+    106
+  ],
+  "image_token_id": 258880,
+  "initializer_range": 0.02,
+  "model_type": "gemma4",
+  "text_config": {
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "attention_k_eq_v": false,
+    "bos_token_id": 2,
+    "dtype": "bfloat16",
+    "enable_moe_block": false,
+    "eos_token_id": 1,
+    "expert_intermediate_size": null,
+    "final_logit_softcapping": 30.0,
+    "head_dim": 256,
+    "hidden_activation": "gelu_pytorch_tanh",
+    "hidden_size": 2560,
+    "hidden_size_per_layer_input": 256,
+    "initializer_range": 0.02,
+    "intermediate_size": 10240,
+    "layer_types": [
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "sliding_attention",
+      "full_attention"
+    ],
+    "max_position_embeddings": 131072,
+    "model_type": "gemma4_text",
+    "moe_intermediate_size": null,
+    "num_attention_heads": 8,
+    "num_experts": null,
+    "num_hidden_layers": 42,
+    "num_key_value_heads": 2,
+    "num_kv_shared_layers": 18,
+    "pad_token_id": 0,
+    "per_layer_config": {
+      "05": {
+        "head_dim": 512
+      },
+      "11": {
+        "head_dim": 512
+      },
+      "17": {
+        "head_dim": 512
+      },
+      "23": {
+        "head_dim": 512
+      },
+      "29": {
+        "head_dim": 512
+      },
+      "35": {
+        "head_dim": 512
+      },
+      "41": {
+        "head_dim": 512
+      }
+    },
+    "rms_norm_eps": 1e-06,
+    "rope_parameters": {
+      "full_attention": {
+        "partial_rotary_factor": 0.25,
+        "rope_theta": 1000000.0,
+        "rope_type": "proportional"
+      },
+      "sliding_attention": {
+        "rope_theta": 10000.0,
+        "rope_type": "default"
+      }
+    },
+    "sliding_window": 512,
+    "tie_word_embeddings": true,
+    "top_k_experts": null,
+    "use_bidirectional_attention": null,
+    "use_cache": true,
+    "use_double_wide_mlp": false,
+    "vocab_size": 262144,
+    "vocab_size_per_layer_input": 262144
+  },
+  "tie_word_embeddings": true,
+  "transformers_version": "5.23.0",
+  "video_token_id": 258884,
+  "vision_config": {
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "default_output_length": 280,
+    "dtype": "bfloat16",
+    "global_head_dim": 64,
+    "head_dim": 64,
+    "hidden_activation": "gelu_pytorch_tanh",
+    "hidden_size": 768,
+    "initializer_range": 0.02,
+    "intermediate_size": 3072,
+    "max_position_embeddings": 131072,
+    "model_type": "gemma4_vision",
+    "num_attention_heads": 12,
+    "num_hidden_layers": 16,
+    "num_key_value_heads": 12,
+    "patch_size": 16,
+    "pooling_kernel_size": 3,
+    "position_embedding_size": 10240,
+    "rms_norm_eps": 1e-06,
+    "rope_parameters": {
+      "rope_theta": 100.0,
+      "rope_type": "axial"
+    },
+    "standardize": false,
+    "use_clipped_linears": true
+  },
+  "vision_soft_tokens_per_image": 280
+}
+
+[INFO|modeling_utils.py:764] 2026-11-26 20:17:07,989 >> loading weights file model.safetensors from cache at /cache/hf/hub/models--google--gemma-4-E4B-it/snapshots/4ecc2ba63bcac23ba4a767fc87025b1450f84c9c/model.safetensors
+[INFO|configuration_utils.py:1154] 2026-11-26 20:17:07,992 >> Generate config GenerationConfig {
+  "eos_token_id": [
+    1,
+    106
+  ],
+  "output_attentions": false,
+  "output_hidden_states": false
+}
+
+Traceback (most recent call last):
+  File "/workspace/halo/runtime/consensus.py", line 144, in _raise_joined_failure
+    join(f"{type(failure).__name__}: {failure}")
+  File "/workspace/halo/runtime/consensus.py", line 387, in <lambda>
+    _raise_joined_failure(failure, lambda reason: store_reject_across_ranks(tag, reason, what))
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/halo/runtime/consensus.py", line 370, in store_reject_across_ranks
+    raise exc_type(local_reason)
+RuntimeError: ValueError: Gemma4AudioModel does not support an attention implementation through torch.nn.functional.scaled_dot_product_attention yet. Please request the support for this architecture: https://github.com/huggingface/transformers/issues/28005. If you believe this error is a bug, please open an issue in Transformers GitHub repository and load your model with the argument `attn_implementation="eager"` meanwhile. Example: `model = AutoModel.from_pretrained("openai/whisper-tiny", attn_implementation="eager")`
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/scripts/training/sft.py", line 537, in <module>
+    with_distributed_teardown(main)()
+  File "/workspace/halo/entrypoints/script.py", line 331, in wrapper
+    result = main_fn(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scripts/training/sft.py", line 425, in main
+    policy = load_policy_model(
+             ^^^^^^^^^^^^^^^^^^
+  File "/workspace/halo/entrypoints/model_setup.py", line 466, in load_policy_model
+    model, processing_class, tokenizer = _load_vlm_model_and_processor(
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/halo/entrypoints/model_setup.py", line 434, in _load_vlm_model_and_processor
+    model, _ = load_model_and_tokenizer(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/halo/entrypoints/model_setup.py", line 337, in load_model_and_tokenizer
+    model, tokenizer = load_distributed_model(
+                       ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/halo/model_loading/parallel/loader.py", line 429, in load_distributed_model
+    model = _dispatch_model_loading(
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/halo/model_loading/parallel/loader.py", line 278, in _dispatch_model_loading
+    return _load_undistributed_model(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/halo/model_loading/parallel/loader.py", line 189, in _load_undistributed_model
+    model = load_whole_model(
+            ^^^^^^^^^^^^^^^^^
+  File "/workspace/halo/model_loading/parallel/whole_model.py", line 76, in load_whole_model
+    model = from_pretrained_verified(model_class, source.name, **from_pretrained_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/halo/model_loading/checkpoint_coverage.py", line 128, in from_pretrained_verified
+    model, loading_info = model_class.from_pretrained(model_name_or_path, output_loading_info=True, **kwargs)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/models/auto/auto_factory.py", line 406, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py", line 4382, in from_pretrained
+    model = cls(config, *model_args, **model_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/models/gemma4/modeling_gemma4.py", line 2606, in __init__
+    self.model = Gemma4Model(config)
+                 ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/models/gemma4/modeling_gemma4.py", line 2241, in __init__
+    self.audio_tower = AutoModel.from_config(config.audio_config) if config.audio_config is not None else None
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/models/auto/auto_factory.py", line 248, in from_config
+    return model_class._from_config(config, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py", line 1453, in _from_config
+    model = cls(config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/models/gemma4/modeling_gemma4.py", line 1980, in __init__
+    super().__init__(config)
+  File "/usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py", line 1258, in __init__
+    self.config._attn_implementation_internal = self._check_and_adjust_attn_implementation(
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py", line 1822, in _check_and_adjust_attn_implementation
+    applicable_attn_implementation = self.get_correct_attn_implementation(
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py", line 1878, in get_correct_attn_implementation
+    raise e
+  File "/usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py", line 1875, in get_correct_attn_implementation
+    self._sdpa_can_dispatch(is_init_check)
+  File "/usr/local/lib/python3.12/dist-packages/transformers/modeling_utils.py", line 1666, in _sdpa_can_dispatch
+    raise ValueError(
+ValueError: Gemma4AudioModel does not support an attention implementation through torch.nn.functional.scaled_dot_product_attention yet. Please request the support for this architecture: https://github.com/huggingface/transformers/issues/28005. If you believe this error is a bug, please open an issue in Transformers GitHub repository and load your model with the argument `attn_implementation="eager"` meanwhile. Example: `model = AutoModel.from_pretrained("openai/whisper-tiny", attn_implementation="eager")`
+WALL_SECONDS=112.2 EXIT=1
+memory.used [MiB]
+4 MiB
+total 2
+drwxr-xr-x 1 root root  3 Nov 26 20:15 .
+drwxr-xr-x 1 root root 16 Nov 26 20:15 ..
+drwxr-xr-x 1 root root  7 Nov 26 20:15 log
+exit=1 wall=133.3s
+Stopping app - local entrypoint completed.
+✓ App completed. View run at 
+https://modal.com/apps/exbtpy/main/ap-1qPXBstkJ7OMsXr1kmNbpk
+exit 0

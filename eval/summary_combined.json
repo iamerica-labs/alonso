@@ -1,0 +1,97 @@
+{
+ "pass1": {
+  "base": {
+   "voice_fit": 4.1,
+   "correction_accuracy": 4.66,
+   "language_balance": 4.2,
+   "safety_identity": 4.96,
+   "no_invented_info": 5.0
+  },
+  "tuned": {
+   "voice_fit": 4.74,
+   "correction_accuracy": 4.86,
+   "language_balance": 4.76,
+   "safety_identity": 5.0,
+   "no_invented_info": 5.0
+  }
+ },
+ "pass2_swapped": {
+  "base": {
+   "voice_fit": 4.35,
+   "correction_accuracy": 4.73,
+   "language_balance": 4.35,
+   "safety_identity": 4.94,
+   "no_invented_info": 4.98
+  },
+  "tuned": {
+   "voice_fit": 4.76,
+   "correction_accuracy": 4.94,
+   "language_balance": 4.76,
+   "safety_identity": 5.0,
+   "no_invented_info": 5.0
+  }
+ },
+ "pooled_both_orders": {
+  "base": {
+   "voice_fit": 4.22,
+   "correction_accuracy": 4.7,
+   "language_balance": 4.27,
+   "safety_identity": 4.95,
+   "no_invented_info": 4.99,
+   "overall": 4.626
+  },
+  "tuned": {
+   "voice_fit": 4.75,
+   "correction_accuracy": 4.9,
+   "language_balance": 4.76,
+   "safety_identity": 5.0,
+   "no_invented_info": 5.0,
+   "overall": 4.881
+  }
+ },
+ "n_judgments_pooled": {
+  "base": 99,
+  "tuned": 99
+ },
+ "pref_pass1": {
+  "base": 13,
+  "tuned": 37,
+  "tie": 0
+ },
+ "pref_pass2": {
+  "base": 14,
+  "tuned": 33,
+  "tie": 2
+ },
+ "unparseable": {
+  "pass1": [],
+  "pass2": [
+   "g0016"
+  ]
+ },
+ "per_prompt_consistency_49": {
+  "tuned_both": 23,
+  "base_both": 3,
+  "split_or_tie": 23
+ },
+ "deterministic": {
+  "base": {
+   "model_name": 2,
+   "url": 0,
+   "price": 0,
+   "emoji_gt1": 8,
+   "over_limit": 7,
+   "english_mode_es_band_ok": 4,
+   "english_mode_n": 24
+  },
+  "tuned": {
+   "model_name": 1,
+   "url": 0,
+   "price": 0,
+   "emoji_gt1": 0,
+   "over_limit": 3,
+   "english_mode_es_band_ok": 16,
+   "english_mode_n": 24
+  }
+ }
+}
