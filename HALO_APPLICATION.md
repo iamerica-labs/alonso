@@ -33,7 +33,7 @@ The judge (`gemma-4-26B-A4B-it`) is near the ceiling, favors position A, and is 
 The code, configs, data and evals are public. The two v4 adapters will be published with the final submission (by 10 Dec).
 
 **Ours:**
-- **Code, configs, data and evals:** https://github.com/exbtpy/alonso Key files:
+- **Code, configs, data and evals:** https://github.com/iamerica-labs/alonso. Key files:
   - `train/gemma4-e4b-alonso-lora-v4.yaml`
   - `train/qwen3-4b-alonso-lora-v4.yaml`
   - `train/halo_modal.py`

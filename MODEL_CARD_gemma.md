@@ -1,13 +1,13 @@
-# Model card: Alonso, Gemma tutor (Gemma 4 E4B-it LoRA, v4), DRAFT, private
+# Model card: Alonso, Gemma tutor (Gemma 4 E4B-it LoRA, v4)
 
-**Status.** This is a draft. The model is a private research artifact for White Circle's Halo Competition and has not been released publicly. Owner: exbtpy. This card is the Gemma half of the Gemma-vs-Qwen pair (see `MODEL_CARD_qwen.md`). It replaces `MODEL_CARD.md`.
+**Status.** A research artifact for White Circle's Halo Competition, from [iAmerica Labs](https://github.com/iamerica-labs). Owner: exbtpy (iAmerica). This card is the Gemma half of the Gemma-vs-Qwen pair (see `MODEL_CARD_qwen.md`).
 
 The current tutor is **v4**, trained on `data/train_v4.jsonl`. v3 numbers are kept for comparison.
 
 ## Base model and weights
 - **Base model:** `google/gemma-4-E4B-it` (Apache 2.0).
 - **Adapter:** LoRA with r=32 and alpha=64, targeting the q/k/v/o/gate/up/down projections (`train/gemma4-e4b-alonso-lora-v4.yaml`). The v3 adapter also used dropout 0.05 and excluded vision-tower modules (`adapters/v3_adapter_config.json`).
-- **Where the weights are:** the private HF repo `exbtpy/alonso-gemma4-e4b-lora-v4` and the Modal volume `alonso-ckpt` (`/ckpt/alonso-gemma4-e4b-lora-v4`, final checkpoint).
+- **Where the weights are:** the HF repo `exbtpy/alonso-gemma4-e4b-lora-v4` (to be published with the submission) and the Modal volume `alonso-ckpt` (`/ckpt/alonso-gemma4-e4b-lora-v4`, final checkpoint).
 
 ## Data
 The v4 model was trained on **577** synthetic multi-turn dialogues (`data/train_v4.jsonl`, `data/v4_report.json`): **520** core + **57** academic (academic share 0.099). The 57 academic rows are 30 seeds plus 27 generated dialogues that passed rules 20–25.
